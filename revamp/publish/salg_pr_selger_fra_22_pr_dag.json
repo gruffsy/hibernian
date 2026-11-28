@@ -1,5 +1,661 @@
 [
     {
+        "ukedag": "Lørdag",
+        "navn": "Amanda Krumsvik",
+        "umoms": "163 365 kr",
+        "db": "17 220 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Hans Kristian Nenset",
+        "umoms": "141 455 kr",
+        "db": "4 378 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Jelle Soest",
+        "umoms": "139 602 kr",
+        "db": "-2 345 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Linn Kristine Terjesen",
+        "umoms": "132 570 kr",
+        "db": "6 702 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Mattis René Andersen",
+        "umoms": "127 611 kr",
+        "db": "-1 251 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Sol Emilie Risdal",
+        "umoms": "121 503 kr",
+        "db": "-1 372 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Kemuel Lillestø",
+        "umoms": "112 885 kr",
+        "db": "-6 951 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Andreas Møllbach",
+        "umoms": "110 649 kr",
+        "db": "13 353 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Mads Kaasa Jacobsen",
+        "umoms": "110 015 kr",
+        "db": "-663 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Fredrik Mølmen",
+        "umoms": "109 472 kr",
+        "db": "-3 572 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Jonas Skog",
+        "umoms": "99 795 kr",
+        "db": "8 380 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Pernille Dall",
+        "umoms": "95 156 kr",
+        "db": "5 895 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Celine Rød",
+        "umoms": "89 054 kr",
+        "db": "-7 933 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Bertil Tangen",
+        "umoms": "82 012 kr",
+        "db": "13 202 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Fredrik Smetan Løken",
+        "umoms": "78 410 kr",
+        "db": "14 110 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Liubov Jonassen",
+        "umoms": "75 858 kr",
+        "db": "14 166 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Joakim Johnsen",
+        "umoms": "72 393 kr",
+        "db": "4 544 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Menglei Chen Ottem",
+        "umoms": "72 166 kr",
+        "db": "673 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Veronica Skaug Bolt Hansen",
+        "umoms": "72 066 kr",
+        "db": "2 670 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Jan Erik Kristiansen",
+        "umoms": "64 802 kr",
+        "db": "758 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Kristoffer Gård",
+        "umoms": "60 112 kr",
+        "db": "-1 248 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Kine Thi Huynh",
+        "umoms": "59 667 kr",
+        "db": "4 395 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tuva Sofie Risdal",
+        "umoms": "57 969 kr",
+        "db": "-1 760 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Christopher Øglænd",
+        "umoms": "53 012 kr",
+        "db": "5 533 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Camilla Orsteen",
+        "umoms": "52 444 kr",
+        "db": "8 162 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Jonas Tjernshaugen",
+        "umoms": "52 178 kr",
+        "db": "400 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Petter Sandvik",
+        "umoms": "48 938 kr",
+        "db": "3 733 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Sjur Eivind Andersen",
+        "umoms": "46 556 kr",
+        "db": "2 562 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Silje Marie Holm",
+        "umoms": "42 096 kr",
+        "db": "6 543 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Frode  Olsen",
+        "umoms": "41 920 kr",
+        "db": "1 740 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "David  Wilhelmsen",
+        "umoms": "36 311 kr",
+        "db": "274 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Milla Forberg Moen",
+        "umoms": "35 072 kr",
+        "db": "7 071 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Steffen Johannes Forup Hansen",
+        "umoms": "34 226 kr",
+        "db": "2 825 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Filip Söderlund",
+        "umoms": "33 442 kr",
+        "db": "4 267 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Kristine Martinsen",
+        "umoms": "31 164 kr",
+        "db": "-5 521 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Linn Christina Johannessen",
+        "umoms": "31 025 kr",
+        "db": "3 323 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Fredrik Frost Pettersen",
+        "umoms": "29 657 kr",
+        "db": "-82 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tommy Fodsung-Noen Kristensen",
+        "umoms": "26 814 kr",
+        "db": "2 025 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Thomas Langheden Kamfjord",
+        "umoms": "25 566 kr",
+        "db": "190 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Aksel Ervik",
+        "umoms": "21 637 kr",
+        "db": "2 345 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Henrik Holmesland",
+        "umoms": "20 467 kr",
+        "db": "-8 206 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tobias Eide",
+        "umoms": "18 391 kr",
+        "db": "-616 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Julie Nilsen Bjølseth",
+        "umoms": "17 919 kr",
+        "db": "-734 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Christina Larsen",
+        "umoms": "17 556 kr",
+        "db": "3 990 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Alexander Bergflødt Ellefsen",
+        "umoms": "17 516 kr",
+        "db": "3 124 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tonje Iren Lilløy-Øygarden",
+        "umoms": "17 455 kr",
+        "db": "3 006 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Cornelius Moen Mossing",
+        "umoms": "16 080 kr",
+        "db": "1 701 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Daniel Hotvedt Aashildrød",
+        "umoms": "11 076 kr",
+        "db": "1 794 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Herman Larsen  Helland",
+        "umoms": "9 881 kr",
+        "db": "-1 009 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Rune Haagensen",
+        "umoms": "6 431 kr",
+        "db": "1 570 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Niyas Ali",
+        "umoms": "5 924 kr",
+        "db": "461 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Arne Thomas Aaltvedt",
+        "umoms": "4 724 kr",
+        "db": "1 365 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Theodor Kristiansen",
+        "umoms": "4 594 kr",
+        "db": "442 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Trond Andreas Frøitland",
+        "umoms": "4 141 kr",
+        "db": "-214 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Martin Hjalmarsson",
+        "umoms": "4 076 kr",
+        "db": "859 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Claes  Lennartson",
+        "umoms": "2 679 kr",
+        "db": "265 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Sindre Heldal",
+        "umoms": "1 768 kr",
+        "db": "-650 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Oscar Gjølme",
+        "umoms": "1 307 kr",
+        "db": "225 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tony K. Fagermo",
+        "umoms": "749 kr",
+        "db": "-87 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Qusai Alshabe",
+        "umoms": "135 kr",
+        "db": "30 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tor Arnold Hansen",
+        "umoms": "127 kr",
+        "db": "63 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Tom Richard Ekeberg",
+        "umoms": "-71 kr",
+        "db": "-46 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Emil Bomhoff",
+        "umoms": "-110 kr",
+        "db": "-21 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Lisa Marie Jemtland",
+        "umoms": "-120 kr",
+        "db": "-69 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Marcus Hidle Brustad",
+        "umoms": "-242 kr",
+        "db": "-53 kr",
+        "butikk": "Sandefjord",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Preben Holset",
+        "umoms": "-432 kr",
+        "db": "-158 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Sander Engum Westgård",
+        "umoms": "-476 kr",
+        "db": "-57 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Mathias Oseid Hagen",
+        "umoms": "-511 kr",
+        "db": "-235 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Thor Aksel Thoresen",
+        "umoms": "-543 kr",
+        "db": "-276 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Pål Magnus Andersen",
+        "umoms": "-559 kr",
+        "db": "-118 kr",
+        "butikk": "Tønsberg",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Valeria Salinas",
+        "umoms": "-670 kr",
+        "db": "-63 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Solveig Jørgensen",
+        "umoms": "-675 kr",
+        "db": "-48 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Mikkel Kihle Lindvig",
+        "umoms": "-824 kr",
+        "db": "23 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Zain Al-Rubay",
+        "umoms": "-1 554 kr",
+        "db": "-570 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Aleksander Bang",
+        "umoms": "-2 279 kr",
+        "db": "-1 252 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Martin Høyer Halvorsen",
+        "umoms": "-2 300 kr",
+        "db": "-866 kr",
+        "butikk": "Kristiansand",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Elin Eilefsen",
+        "umoms": "-2 558 kr",
+        "db": "-312 kr",
+        "butikk": "Larvik",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Ida Pernille Iversen",
+        "umoms": "-2 636 kr",
+        "db": "-510 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Heidi Kristensen Voje",
+        "umoms": "-3 492 kr",
+        "db": "-1 041 kr",
+        "butikk": "Bamble",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "James Michael McGurty",
+        "umoms": "-3 982 kr",
+        "db": "-1 721 kr",
+        "butikk": "Skien",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Aksel Lindstrøm",
+        "umoms": "-6 297 kr",
+        "db": "-427 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Laila Skripeland",
+        "umoms": "-6 876 kr",
+        "db": "-1 184 kr",
+        "butikk": "Arendal",
+        "fakturadato": 20261128
+    },
+    {
         "ukedag": "Fredag",
         "navn": "Hans Kristian Nenset",
         "umoms": "193 859 kr",
@@ -50737,18 +51393,18 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Ida Pernille Iversen",
-        "umoms": "-79 kr",
-        "db": "-40 kr",
-        "butikk": "Skien",
-        "fakturadato": 20260822
-    },
-    {
-        "ukedag": "Lørdag",
         "navn": "Pål Magnus Andersen",
         "umoms": "-79 kr",
         "db": "134 kr",
         "butikk": "Tønsberg",
+        "fakturadato": 20260822
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Ida Pernille Iversen",
+        "umoms": "-79 kr",
+        "db": "-40 kr",
+        "butikk": "Skien",
         "fakturadato": 20260822
     },
     {
@@ -54401,18 +55057,18 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Thor Aksel Thoresen",
-        "umoms": "-1 919 kr",
-        "db": "-1 225 kr",
-        "butikk": "Kristiansand",
-        "fakturadato": 20260815
-    },
-    {
-        "ukedag": "Lørdag",
         "navn": "Elias Saubrekka",
         "umoms": "-1 919 kr",
         "db": "-553 kr",
         "butikk": "Skien",
+        "fakturadato": 20260815
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Thor Aksel Thoresen",
+        "umoms": "-1 919 kr",
+        "db": "-1 225 kr",
+        "butikk": "Kristiansand",
         "fakturadato": 20260815
     },
     {
@@ -128889,18 +129545,18 @@
     },
     {
         "ukedag": "Mandag",
-        "navn": "Herman Larsen  Helland",
-        "umoms": "-159 kr",
-        "db": "-98 kr",
-        "butikk": "Bamble",
-        "fakturadato": 20260316
-    },
-    {
-        "ukedag": "Mandag",
         "navn": "Valeria Salinas",
         "umoms": "-159 kr",
         "db": "-59 kr",
         "butikk": "Kristiansand",
+        "fakturadato": 20260316
+    },
+    {
+        "ukedag": "Mandag",
+        "navn": "Herman Larsen  Helland",
+        "umoms": "-159 kr",
+        "db": "-98 kr",
+        "butikk": "Bamble",
         "fakturadato": 20260316
     },
     {
@@ -129377,17 +130033,17 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Marius Olsen",
+        "navn": "Torstein Sandve",
         "umoms": "-158 kr",
-        "db": "-80 kr",
+        "db": "-77 kr",
         "butikk": "Arendal",
         "fakturadato": 20260314
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Torstein Sandve",
+        "navn": "Marius Olsen",
         "umoms": "-158 kr",
-        "db": "-77 kr",
+        "db": "-80 kr",
         "butikk": "Arendal",
         "fakturadato": 20260314
     },
@@ -222841,18 +223497,18 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Marcus Hidle Brustad",
-        "umoms": "-359 kr",
-        "db": "-22 kr",
-        "butikk": "Sandefjord",
-        "fakturadato": 20250906
-    },
-    {
-        "ukedag": "Lørdag",
         "navn": "James Michael McGurty",
         "umoms": "-359 kr",
         "db": "-134 kr",
         "butikk": "Skien",
+        "fakturadato": 20250906
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Marcus Hidle Brustad",
+        "umoms": "-359 kr",
+        "db": "-22 kr",
+        "butikk": "Sandefjord",
         "fakturadato": 20250906
     },
     {
@@ -290561,17 +291217,17 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Ida Pernille Iversen",
+        "navn": "Elias Saubrekka",
         "umoms": "-799 kr",
-        "db": "-314 kr",
+        "db": "126 kr",
         "butikk": "Skien",
         "fakturadato": 20250419
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Elias Saubrekka",
+        "navn": "Ida Pernille Iversen",
         "umoms": "-799 kr",
-        "db": "126 kr",
+        "db": "-314 kr",
         "butikk": "Skien",
         "fakturadato": 20250419
     },
@@ -326089,18 +326745,18 @@
     },
     {
         "ukedag": "Onsdag",
-        "navn": "Fredrik Mølmen",
-        "umoms": "-559 kr",
-        "db": "-77 kr",
-        "butikk": "Bamble",
-        "fakturadato": 20250205
-    },
-    {
-        "ukedag": "Onsdag",
         "navn": "Helge Johansen",
         "umoms": "-559 kr",
         "db": "-269 kr",
         "butikk": "Tønsberg",
+        "fakturadato": 20250205
+    },
+    {
+        "ukedag": "Onsdag",
+        "navn": "Fredrik Mølmen",
+        "umoms": "-559 kr",
+        "db": "-77 kr",
+        "butikk": "Bamble",
         "fakturadato": 20250205
     },
     {
@@ -341305,18 +341961,18 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Menglei Chen Ottem",
-        "umoms": "-78 kr",
-        "db": "-34 kr",
-        "butikk": "Larvik",
-        "fakturadato": 20250104
-    },
-    {
-        "ukedag": "Lørdag",
         "navn": "Joakim Johnsen",
         "umoms": "-78 kr",
         "db": "-34 kr",
         "butikk": "Skien",
+        "fakturadato": 20250104
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Menglei Chen Ottem",
+        "umoms": "-78 kr",
+        "db": "-34 kr",
+        "butikk": "Larvik",
         "fakturadato": 20250104
     },
     {
@@ -343857,18 +344513,18 @@
     },
     {
         "ukedag": "Lørdag",
-        "navn": "Patrick Johansen",
-        "umoms": "-239 kr",
-        "db": "-28 kr",
-        "butikk": "Arendal",
-        "fakturadato": 20241228
-    },
-    {
-        "ukedag": "Lørdag",
         "navn": "Linn Christina Johannessen",
         "umoms": "-239 kr",
         "db": "-46 kr",
         "butikk": "Larvik",
+        "fakturadato": 20241228
+    },
+    {
+        "ukedag": "Lørdag",
+        "navn": "Patrick Johansen",
+        "umoms": "-239 kr",
+        "db": "-28 kr",
+        "butikk": "Arendal",
         "fakturadato": 20241228
     },
     {
@@ -372313,18 +372969,18 @@
     },
     {
         "ukedag": "Torsdag",
-        "navn": "Anette Omland Brubakken",
-        "umoms": "-95 kr",
-        "db": "-66 kr",
-        "butikk": "Bamble",
-        "fakturadato": 20241031
-    },
-    {
-        "ukedag": "Torsdag",
         "navn": "Andrea Isabell Samuelsen",
         "umoms": "-95 kr",
         "db": "-54 kr",
         "butikk": "Arendal",
+        "fakturadato": 20241031
+    },
+    {
+        "ukedag": "Torsdag",
+        "navn": "Anette Omland Brubakken",
+        "umoms": "-95 kr",
+        "db": "-66 kr",
+        "butikk": "Bamble",
         "fakturadato": 20241031
     },
     {
@@ -487873,17 +488529,17 @@
     },
     {
         "ukedag": "Fredag",
-        "navn": "Andrea Isabell Samuelsen",
+        "navn": "Preben Jacobsen",
         "umoms": "27 465 kr",
-        "db": "1 664 kr",
+        "db": "9 722 kr",
         "butikk": "Arendal",
         "fakturadato": 20240301
     },
     {
         "ukedag": "Fredag",
-        "navn": "Preben Jacobsen",
+        "navn": "Andrea Isabell Samuelsen",
         "umoms": "27 465 kr",
-        "db": "9 722 kr",
+        "db": "1 664 kr",
         "butikk": "Arendal",
         "fakturadato": 20240301
     },
