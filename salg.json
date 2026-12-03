@@ -1,15 +1,5 @@
 [
     {
-        "butikk": "Thursday",
-        "Klient": 7,
-        "mmoms": "3 844 248 kr",
-        "umoms": "3 075 399 kr",
-        "db": " 111 130 kr",
-        "dg": "3.6%",
-        "antord": 1810,
-        "prord": " 2 124 kr"
-    },
-    {
         "butikk": "Friday",
         "Klient": 7,
         "mmoms": "5 284 102 kr",
@@ -58,5 +48,15 @@
         "dg": "22.7%",
         "antord": 1275,
         "prord": " 1 114 kr"
+    },
+    {
+        "butikk": "Thursday",
+        "Klient": 7,
+        "mmoms": "1 169 794 kr",
+        "umoms": " 935 835 kr",
+        "db": " 245 875 kr",
+        "dg": "26.3%",
+        "antord": 1252,
+        "prord": "  934 kr"
     }
 ]
