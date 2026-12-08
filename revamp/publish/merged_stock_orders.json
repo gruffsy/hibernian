@@ -560,7 +560,7 @@
         "Paller på vei": 1,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 46.08
             }
         ]
@@ -606,7 +606,7 @@
         "Paller på vei": 1,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 51.84
             }
         ]
@@ -652,7 +652,7 @@
         "Paller på vei": 1,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 57.6
             }
         ]
@@ -682,7 +682,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 103.68
             }
         ]
@@ -693,13 +693,7 @@
         "antall på lager": 57.6,
         "antall pr pall": 57.6,
         "Paller på lager": 1,
-        "Paller på vei": 1,
-        "Bestilling på vei": [
-            {
-                "Ukenr": "1/2027",
-                "Antall": 57.6
-            }
-        ]
+        "Paller på vei": 0
     },
     {
         "Prodno": "300000000000062411",
@@ -718,7 +712,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 115.2
             }
         ]
@@ -732,7 +726,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 92.16
             }
         ]
@@ -746,7 +740,7 @@
         "Paller på vei": 1,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 57.6
             }
         ]
@@ -760,7 +754,7 @@
         "Paller på vei": 7,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 322.56
             }
         ]
@@ -806,7 +800,7 @@
         "Paller på vei": 1,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 57.6
             }
         ]
@@ -868,7 +862,7 @@
         "Paller på vei": 4,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 184.32
             }
         ]
@@ -882,7 +876,7 @@
         "Paller på vei": 10,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
+                "Ukenr": "53/2026",
                 "Antall": 518.4
             }
         ]
@@ -893,11 +887,19 @@
         "antall på lager": 875.5,
         "antall pr pall": 46.1,
         "Paller på lager": 19,
-        "Paller på vei": 41,
+        "Paller på vei": 46,
         "Bestilling på vei": [
             {
-                "Ukenr": "1/2027",
-                "Antall": 1889.28
+                "Ukenr": "53/2026",
+                "Antall": 645.12
+            },
+            {
+                "Ukenr": "53/2026",
+                "Antall": 230.4
+            },
+            {
+                "Ukenr": "53/2026",
+                "Antall": 1244.16
             }
         ]
     },
