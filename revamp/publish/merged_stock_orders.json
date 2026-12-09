@@ -146,9 +146,9 @@
     {
         "Prodno": "03700063",
         "Beskrivelse": "CAS CEMENTO CASSERO ANTRACITE 30X30",
-        "antall på lager": 51.8,
+        "antall på lager": 0.0,
         "antall pr pall": 51.8,
-        "Paller på lager": 1,
+        "Paller på lager": 0,
         "Paller på vei": 0
     },
     {
@@ -506,9 +506,9 @@
     {
         "Prodno": "11950041",
         "Beskrivelse": "CAS TERRAZZO WHITE 60X60",
-        "antall på lager": 86.4,
+        "antall på lager": 43.2,
         "antall pr pall": 43.2,
-        "Paller på lager": 2,
+        "Paller på lager": 1,
         "Paller på vei": 0
     },
     {
@@ -816,17 +816,17 @@
     {
         "Prodno": "300000000000038781",
         "Beskrivelse": "CIF NEXUS PEARL  60x120 - XS",
-        "antall på lager": 207.4,
+        "antall på lager": 155.5,
         "antall pr pall": 51.8,
-        "Paller på lager": 4,
+        "Paller på lager": 3,
         "Paller på vei": 0
     },
     {
         "Prodno": "300000000000044556",
         "Beskrivelse": "CIF NEXUS PEARL 60x60",
-        "antall på lager": 46.1,
+        "antall på lager": 0.0,
         "antall pr pall": 46.1,
-        "Paller på lager": 1,
+        "Paller på lager": 0,
         "Paller på vei": 0
     },
     {
@@ -884,9 +884,9 @@
     {
         "Prodno": "300000000000035668",
         "Beskrivelse": "CIF OVERLAND SAND 60X60",
-        "antall på lager": 875.5,
+        "antall på lager": 829.4,
         "antall pr pall": 46.1,
-        "Paller på lager": 19,
+        "Paller på lager": 18,
         "Paller på vei": 46,
         "Bestilling på vei": [
             {
@@ -1618,9 +1618,9 @@
     {
         "Prodno": "PN6061",
         "Beskrivelse": "LTG NUVOLA BEIGE 60X60",
-        "antall på lager": 553.0,
+        "antall på lager": 460.8,
         "antall pr pall": 46.1,
-        "Paller på lager": 12,
+        "Paller på lager": 10,
         "Paller på vei": 0
     },
     {
@@ -1772,9 +1772,9 @@
     {
         "Prodno": "LTG2100-661",
         "Beskrivelse": "LTG TERRA ANTRACITE 60X60",
-        "antall på lager": 368.6,
+        "antall på lager": 322.6,
         "antall pr pall": 46.1,
-        "Paller på lager": 8,
+        "Paller på lager": 7,
         "Paller på vei": 0
     },
     {
@@ -2016,7 +2016,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 92.16
             }
         ]
@@ -2027,11 +2027,11 @@
         "antall på lager": 0.0,
         "antall pr pall": 52.1,
         "Paller på lager": 0,
-        "Paller på vei": 7,
+        "Paller på vei": 6,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
-                "Antall": 364.693
+                "Ukenr": "50/2026",
+                "Antall": 312.595
             }
         ]
     },
@@ -2044,7 +2044,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 103.68
             }
         ]
@@ -2066,7 +2066,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 92.16
             }
         ]
@@ -2168,7 +2168,7 @@
         "Paller på vei": 7,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 322.56
             }
         ]
@@ -2198,7 +2198,7 @@
         "Paller på vei": 2,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 103.68
             }
         ]
@@ -2212,7 +2212,7 @@
         "Paller på vei": 6,
         "Bestilling på vei": [
             {
-                "Ukenr": "53/2026",
+                "Ukenr": "50/2026",
                 "Antall": 276.48
             }
         ]
