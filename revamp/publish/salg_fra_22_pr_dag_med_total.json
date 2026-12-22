@@ -1,5 +1,93 @@
 [
     {
+        "fakturadato": 20261222,
+        "butikk": "Skien",
+        "Klient": "0",
+        "mmoms": "166 307 kr",
+        "umoms": "133 046 kr",
+        "db": "41 603 kr",
+        "dg": "31.0%",
+        "antord": "251",
+        "prord": "662 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Kristiansand",
+        "Klient": "2",
+        "mmoms": "241 361 kr",
+        "umoms": "193 088 kr",
+        "db": "57 874 kr",
+        "dg": "30.0%",
+        "antord": "274",
+        "prord": "880 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Tønsberg",
+        "Klient": "3",
+        "mmoms": "106 333 kr",
+        "umoms": "85 066 kr",
+        "db": "23 765 kr",
+        "dg": "28.0%",
+        "antord": "174",
+        "prord": "611 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Arendal",
+        "Klient": "4",
+        "mmoms": "297 174 kr",
+        "umoms": "237 739 kr",
+        "db": "62 940 kr",
+        "dg": "26.0%",
+        "antord": "265",
+        "prord": "1 121 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Sandefjord",
+        "Klient": "5",
+        "mmoms": "84 714 kr",
+        "umoms": "67 773 kr",
+        "db": "22 744 kr",
+        "dg": "34.0%",
+        "antord": "194",
+        "prord": "436 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Larvik",
+        "Klient": "6",
+        "mmoms": "173 815 kr",
+        "umoms": "139 052 kr",
+        "db": "33 621 kr",
+        "dg": "24.0%",
+        "antord": "127",
+        "prord": "1 368 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Bamble",
+        "Klient": "7",
+        "mmoms": "149 884 kr",
+        "umoms": "119 907 kr",
+        "db": "28 884 kr",
+        "dg": "24.0%",
+        "antord": "177",
+        "prord": "846 kr"
+    },
+    {
+        "fakturadato": 20261222,
+        "butikk": "Totalt",
+        "Klient": 99,
+        "mmoms": "1 219 588 kr",
+        "umoms": "975 671 kr",
+        "db": "271 431 kr",
+        "dg": "27.8%",
+        "antord": "1 462",
+        "prord": "834 kr"
+    },
+    {
         "fakturadato": 20261221,
         "butikk": "Skien",
         "Klient": "0",
